@@ -1,0 +1,49 @@
+.wrapper {
+  background: #fff;
+
+}
+
+/* Top row */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+    padding: 10px 16px;
+}
+
+/* Tabs container */
+.tabs {
+  display: flex;
+  /* gap: 8px; */
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+/* Hide scrollbar (optional) */
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+.tabs {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Individual tab */
+.tab {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #FFFFFF;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  /* color: #333; */
+}
+
+/* Active tab */
+.activeTab {
+  background: #4f46e5; /* blue */
+  color: #fff;
+  font-weight: 500;
+}

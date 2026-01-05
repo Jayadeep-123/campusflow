@@ -1,0 +1,74 @@
+.footerContainer {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  left: 18%;
+  right: 10px;
+  padding: 15px 40px;
+  border: none;
+  z-index: 499;
+
+
+  /* ✅ UPDATED BACKGROUND */
+  /* This creates a white tint that gets slightly more solid towards the bottom, 
+     but stays transparent enough to let the blur show through. */
+  background: linear-gradient(
+    180deg, 
+    rgba(255, 255, 255, 0.6) 0%, 
+    rgba(255, 255, 255, 0.85) 100%
+  );
+
+  /* ✅ INCREASED BLUR */
+  /* Increased from 12px to 20px for an "excellent" creamy blur */
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+
+  /* Optional: A very subtle border helps define the edge on white backgrounds */
+  border-top: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+
+
+
+.center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap:12px;
+}
+
+.right {
+  position: absolute;
+  right: 40px;
+}
+
+.skipButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #3425ff;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.skipIcon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  margin-top: 2px; /* ✅ adjust icon vertical alignment */
+}
+
+.skipText {
+  text-decoration: underline;
+  text-underline-offset: 3px; /* ✅ make underline lower */
+}
+
+.skipButton:hover .skipText {
+  color: #271ac7;
+}
+
+
